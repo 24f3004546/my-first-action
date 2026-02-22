@@ -1,0 +1,16 @@
+name: Simple Test Action
+
+on: [push]  # Triggers when you push code
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # Uses GitHub's free Linux computer (runner)
+    steps:
+      - name: Checkout code  # Step 1: Grabs your repo files
+        uses: actions/checkout@v4
+        
+      - name: 24f3004546@ds.study.iitm.ac.in  # Step 2: Your required step with email
+        run: echo "Hello from Arjun's action!"
+        
+      - name: List files  # Step 3: Shows what files exist (optional fun step)
+        run: ls -la
